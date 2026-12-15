@@ -23,31 +23,3 @@ Karthik used AI to brainstorm the kinds of ethical issues to think about, such a
 We used AI to get feedback on the order and structure of the whole presentation.
 
 We also used AI to adjust the look of the slides: the theme, colours, fonts, spacing and layout. This was only about how the slides look. The content, numbers, charts, speaker notes and conclusions come from our own work and our own code outputs.
-
-## What we did not use AI for
-
-- We did not use it to write the final code or the full pipeline.
-- We did not use it to do the final cleaning, feature engineering, training, cross-validation, feature selection or tuning.
-- We did not use it to produce the final results, charts or scores.
-- We did not use it to choose the best model, interpret the results or write the conclusions and ethics discussion.
-- We did not use it to make up data, results or references. We checked our references against the original sources.
-
-## Personal log
-
-Each person fills in their own rows with what actually happened. Only write things you really did.
-
-| Date | Name | Tool | What I asked | What I did with the answer | How I checked it |
-|---|---|---|---|---|---|
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-
-## Personal declaration
-
-- Name and student number:
-- I can explain my own slides and the code behind them: yes / no
-- Anything AI gave me that I changed or threw away:
-
-## Evidence we kept
-
-- [ ] Screenshots or exports of our AI chats (saved on our own computers)
-- [ ] References checked against the original sources
