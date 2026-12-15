@@ -19,7 +19,7 @@ pip install -r requirements.txt
 python run_analysis.py
 ```
 
-Takes a few minutes. Everything is seeded (7003). It writes tables to `outputs/tables` and charts to `outputs/figures`.
+Tested with Python 3.14.7 and the package versions pinned in `requirements.txt`. Takes about 2 minutes. Everything is seeded (7003). It writes tables to `outputs/tables` and charts to `outputs/figures`.
 
 ## Method
 
@@ -67,5 +67,5 @@ Boosting has the lowest validation MAE but Ridge wins the holdout, reducing MAE 
 | GridSearchCV | slide 10, `grid_search_results.csv` |
 | Applications and ethics | slides 13, 14 |
 | Critique and limits | slides 12, 15, 18 |
-| Individual reflections | slides 19 to 22 |
+| Individual reflections | last slide of each submission file (slides 19 to 22 in the group deck) |
 | Repository link | slide 16, https://github.com/Jagann396/gb-day-ahead-demand-forecast |
