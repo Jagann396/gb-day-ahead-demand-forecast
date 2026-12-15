@@ -1,5 +1,7 @@
 # Day-ahead power demand in Great Britain
 
+Repository: https://github.com/Jagann396/gb-day-ahead-demand-forecast
+
 LDS7003M Component 2 group project. Forecasts NESO National Demand (MW) for every half-hour of the next UK settlement day at 12:00 the day before, using calendar features and demand lagged 28, 35 and 42 days.
 
 ## Data
@@ -66,4 +68,4 @@ Boosting has the lowest validation MAE but Ridge wins the holdout, reducing MAE 
 | Applications and ethics | slides 13, 14 |
 | Critique and limits | slides 12, 15, 18 |
 | Individual reflections | slides 19 to 22 |
-| Repository link | add on slide 16 before submitting |
+| Repository link | slide 16, https://github.com/Jagann396/gb-day-ahead-demand-forecast |
