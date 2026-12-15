@@ -1,0 +1,15 @@
+{
+  "observations": 13102,
+  "min_gw": 12.803,
+  "max_gw": 45.924,
+  "median_gw": 24.1525,
+  "q1_gw": 20.815,
+  "q3_gw": 27.885,
+  "iqr_outliers": 597,
+  "max_at": "17:00 on 09 January",
+  "weekday_0800_gw": 28.737738461538463,
+  "weekend_0800_gw": 22.37275641025641,
+  "january_mean_gw": 33.30282728494624,
+  "may_mean_gw": 21.7065625,
+  "lag7_pearson": 0.8909407614647802
+}

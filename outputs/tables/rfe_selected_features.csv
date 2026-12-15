@@ -1,0 +1,4 @@
+model,n_selected,selected,dropped
+Ridge,10,"tod1_sin, tod2_sin, doy_sin, doy_cos, is_weekend, is_bank_holiday, lag28_same_slot, lag35_same_slot, lag35_day_mean, lag42_day_mean","tod1_cos, tod2_cos, dow_sin, dow_cos, lag42_same_slot, lag28_day_mean"
+Random forest,14,"tod1_sin, tod1_cos, tod2_sin, tod2_cos, dow_sin, doy_sin, doy_cos, is_weekend, is_bank_holiday, lag28_same_slot, lag35_same_slot, lag42_same_slot, lag35_day_mean, lag42_day_mean","dow_cos, lag28_day_mean"
+Histogram boosting,14,"tod1_sin, tod1_cos, tod2_sin, tod2_cos, dow_sin, doy_sin, doy_cos, is_weekend, is_bank_holiday, lag28_same_slot, lag35_same_slot, lag42_same_slot, lag35_day_mean, lag42_day_mean","dow_cos, lag28_day_mean"

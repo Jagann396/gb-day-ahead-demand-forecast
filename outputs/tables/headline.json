@@ -1,0 +1,79 @@
+{
+  "best_by_validation": "Histogram boosting",
+  "best_params": {
+    "Ridge": {
+      "model__alpha": 100.0,
+      "select__n_features_to_select": 10
+    },
+    "Random forest": {
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 3,
+      "select__n_features_to_select": 14
+    },
+    "Histogram boosting": {
+      "model__learning_rate": 0.05,
+      "model__max_leaf_nodes": 15,
+      "select__n_features_to_select": 14
+    }
+  },
+  "n_modelled_half_hours": 15504,
+  "n_test_half_hours": 4418,
+  "validation_mean_gw": 22.32038316993464,
+  "test_mean_gw": 28.839636713444996,
+  "worst_abs_date": "22 November 2025",
+  "worst_abs_clock": "15:00",
+  "worst_abs_signed_gw": -13.145073820114034,
+  "under_date": "22 November 2025",
+  "under_clock": "15:00",
+  "under_forecast_gw": 23.415926179885965,
+  "under_actual_gw": 36.561,
+  "under_gap_gw": 13.145073820114034,
+  "rfe_gain_pct_boosting": 4.803392122555835,
+  "boosting_mae_all_features": 2117.537270105612,
+  "top_decile_threshold_gw": 36.73160000000001,
+  "train_p90_gw": 30.053699999999996,
+  "test_share_above_train_p90_pct": 43.866002716161155,
+  "bootstrap_ci_boosting_minus_baseline_mw": [
+    -126.92951399155316,
+    818.1754960919037
+  ],
+  "boosting_minus_baseline_mw": 331.19998934096657,
+  "residual_params": {
+    "Ridge (residual)": {
+      "model__alpha": 1000.0,
+      "select__n_features_to_select": 20
+    },
+    "Random forest (residual)": {
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 3,
+      "select__n_features_to_select": 14
+    },
+    "Histogram boosting (residual)": {
+      "model__learning_rate": 0.05,
+      "model__max_leaf_nodes": 15,
+      "model__min_samples_leaf": 40,
+      "select__n_features_to_select": 14
+    }
+  },
+  "ridge_top_decile_underpredicted_pct": 99.77375565610859,
+  "neso_mae_mw": 652.2813490267089,
+  "neso_rmse_mw": 857.935957436229,
+  "neso_matched_half_hours": 4418,
+  "ridge_top_decile_mae": 6315.381313695678,
+  "baseline_top_decile_mae": 5092.902714932126,
+  "eda": {
+    "observations": 13102,
+    "min_gw": 12.803,
+    "max_gw": 45.924,
+    "median_gw": 24.1525,
+    "q1_gw": 20.815,
+    "q3_gw": 27.885,
+    "iqr_outliers": 597,
+    "max_at": "17:00 on 09 January",
+    "weekday_0800_gw": 28.737738461538463,
+    "weekend_0800_gw": 22.37275641025641,
+    "january_mean_gw": 33.30282728494624,
+    "may_mean_gw": 21.7065625,
+    "lag7_pearson": 0.8909407614647802
+  }
+}

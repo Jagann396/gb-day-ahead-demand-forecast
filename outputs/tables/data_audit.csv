@@ -1,0 +1,9 @@
+check,value
+Half-hourly records,17520
+Fields in source CSV,22
+Missing ND values,0
+Duplicate settlement keys,0
+Non-positive ND values,0
+UTC gaps other than 30 minutes,0
+Periods on 30 March 2025,46
+Periods on 26 October 2025,50
