@@ -67,5 +67,5 @@ Boosting has the lowest validation MAE but Ridge wins the holdout, reducing MAE 
 | GridSearchCV | slide 10, `grid_search_results.csv` |
 | Applications and ethics | slides 13, 14 |
 | Critique and limits | slides 12, 15, 18 |
-| Individual reflections | last slide of each submission file (slides 19 to 22 in the group deck) |
+| Individual reflections | last slide of each submission file |
 | Repository link | slide 16, https://github.com/Jagann396/gb-day-ahead-demand-forecast |
